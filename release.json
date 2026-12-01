@@ -1,11 +1,9 @@
 {
   "format": 1,
   "product": "RTKBD-Base",
-  "version": "1.2.168",
-  "firmware": "rtkbd-base-v1.2.168-github-auto.bin",
-  "firmwareUrl": "https://github.com/monower2000/RTKBD-Public/releases/download/v1.2.168/rtkbd-base-v1.2.168-github-auto.bin",
-  "firmwareSha256": "ac488c38da46dd81368244043a12ebf7a064186ddcad62134af40d94a62aec03",
-  "firmware_sha256": "ac488c38da46dd81368244043a12ebf7a064186ddcad62134af40d94a62aec03",
-  "flash_size": "4MB",
-  "ota": {"scope": "application-image", "boardIndependent": true}
+  "version": "1.2.245",
+  "firmware": "rtkbd-base-idf-1.2.245.bin",
+  "firmwareUrl": "https://github.com/monower2000/RTKBD-Public/releases/download/v1.2.245/rtkbd-base-idf-1.2.245.bin",
+  "firmwareSha256": "b1f4dc7705ce43a7b1399a4be48bc93c7840d01e1f3d96e76d3172680e41085b",
+  "flash_size": "4MB"
 }
