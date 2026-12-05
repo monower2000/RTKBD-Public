@@ -2,9 +2,9 @@
 
 Raw2Rinex is an offline Android converter for SingularXYZ static raw and RTCM3 files to RINEX 3.04.
 
-- Version: `2.2.0`
-- Release APK: [Raw2Rinex-2.2.0-release.apk](Raw2Rinex-2.2.0-release.apk)
-- SHA-256: `c013399cb934f844ef540d255ca63d2cdeb6de87f30ee61c2b30daeba03e5c5f`
+- Version: `2.2.1`
+- Release APK: [Raw2Rinex-2.2.1-release.apk](Raw2Rinex-2.2.1-release.apk)
+- SHA-256: `ef7cea1a0a53d591167b71d9e42f619e0a7e51187b742e4d3a8e738d896b3279`
 - Logo: [Raw2Rinex-logo.png](Raw2Rinex-logo.png)
 
 ![Raw2Rinex logo](Raw2Rinex-logo.png)
