@@ -23,10 +23,7 @@ jobs:
           java-version: '17'
       - uses: android-actions/setup-android@v3
         with:
-          packages: |
-            platform-tools
-            platforms;android-34
-            build-tools;34.0.0
+          packages: platform-tools platforms;android-34 build-tools;34.0.0
       - name: Build release APK
         run: ./gradlew :app:assembleRelease --no-daemon
       - name: Upload release APK artifact
