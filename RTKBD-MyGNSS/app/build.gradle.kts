@@ -7,7 +7,7 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.rtkbd.rtkbdmygnss"
+        applicationId = "com.rtkbd.mygnss"
         minSdk = 26
         targetSdk = 34
         versionCode = 4
