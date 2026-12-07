@@ -10,8 +10,8 @@ android {
         applicationId = "com.rtkbd.mygnss"
         minSdk = 26
         targetSdk = 34
-        versionCode = 4
-        versionName = "1.0.4"
+        versionCode = 5
+        versionName = "1.0.10"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -51,7 +51,7 @@ android {
     applicationVariants.all {
         outputs.all {
             (this as com.android.build.gradle.internal.api.BaseVariantOutputImpl)
-                .outputFileName = "rtkbd-mygnss-v1.0.4.apk"
+                .outputFileName = "rtkbd-mygnss-v1.0.10.apk"
         }
     }
 }
