@@ -29,11 +29,11 @@ jobs:
       - name: Upload release APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: rtkbd-mygnss-release
+          name: rtkbd-mygnss
           path: RTKBD-MyGNSS/app/build/outputs/apk/release/*.apk
       - name: Publish release APK
         if: startsWith(github.ref, 'refs/tags/mygnss-v')
         uses: softprops/action-gh-release@v2
         with:
           generate_release_notes: true
-          files: RTKBD-MyGNSS/app/build/outputs/apk/release/*.apk
+          files: RTKBD-MyGNSS/app/build/outputs/apk/release/rtkbd-mygnss.apk
