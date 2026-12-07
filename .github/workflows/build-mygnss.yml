@@ -18,11 +18,16 @@ jobs:
         working-directory: RTKBD-MyGNSS
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
       - uses: android-actions/setup-android@v3
+        with:
+          packages: |
+            platform-tools
+            platforms;android-34
+            build-tools;34.0.0
       - name: Build debug APK
         run: ./gradlew :app:assembleDebug --no-daemon
       - name: Upload APK
