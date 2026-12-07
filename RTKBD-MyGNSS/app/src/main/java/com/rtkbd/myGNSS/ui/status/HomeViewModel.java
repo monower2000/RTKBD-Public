@@ -36,8 +36,8 @@ import java.util.Date;
 import java.util.List;
 
 public class HomeViewModel extends ViewModel {
-    StringBuilder sb1 = new StringBuilder("卫星类型").append('\n').append('\n');
-    StringBuilder sb2 = new StringBuilder("可见卫星数目").append('\n').append('\n');
+    StringBuilder sb1 = new StringBuilder("Satellite type").append('\n').append('\n');
+    StringBuilder sb2 = new StringBuilder("Visible satellites").append('\n').append('\n');
     static obsd_t[] obs = new obsd_t[getMaxSat()];
     static BufferedWriter bufferedWriter;
     static boolean support_CarrierPhase = true;

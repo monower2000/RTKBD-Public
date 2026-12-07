@@ -619,10 +619,10 @@ public class MainActivity extends AppCompatActivity implements OnRtcmDataReceive
         boolean isServiceRunning = isMyServiceRunning();
         if (isServiceRunning) {
             // 服务正在运行
-            showNotification("服务正在运行");
+            showNotification("Service is running");
         } else {
             // 服务未运行
-            showNotification("服务未运行");
+            showNotification("Service is not running");
         }
     }
     private void showNotification(String message) {
@@ -634,7 +634,7 @@ public class MainActivity extends AppCompatActivity implements OnRtcmDataReceive
         notificationManager.createNotificationChannel(channel);
 
         Notification notification = new NotificationCompat.Builder(this, channelId)
-                .setContentTitle("服务状态")
+                .setContentTitle("Service status")
                 .setContentText(message)
                 .setSmallIcon(R.drawable.position_icon) // 替换为你的图标
                 .build();

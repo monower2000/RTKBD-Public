@@ -176,7 +176,7 @@ public class NtripViewModel extends ViewModel implements OnRtcmDataReceivedListe
                         int bytesRead;
                         while (((bytesRead = bis.read(buffer)) != -1)&&isRunning) {
                             if(firstreceive){
-                                toastMessage.postValue("正在获取RTCM数据");
+                                toastMessage.postValue("Receiving RTCM data");
 //                                menuItem.setEnabled(true);
                                 firstreceive = false;
                             }

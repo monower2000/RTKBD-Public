@@ -239,10 +239,10 @@ public class FtpConnection {
                 try (OutputStream outputStream = Files.newOutputStream(Paths.get(myDir.getPath() + "/" + preclatestFile.getName()))) {
                     boolean success = ftpClient.retrieveFile(remoteFilePath2, outputStream);
                     if (success) {
-                        handler.post(() -> Toast.makeText(context, "精密星历下载成功"+Year+dayOfYear+strCurrentUtcHour, Toast.LENGTH_SHORT).show());
+                        handler.post(() -> Toast.makeText(context, "Precise ephemeris downloaded successfully: "+Year+dayOfYear+strCurrentUtcHour, Toast.LENGTH_SHORT).show());
                         Log.d(TAG, preclatestFile.getName() + " has been downloaded successfully.");
                     }else {
-                        handler.post(() ->Toast.makeText(context, "下载失败"+Year+dayOfYear+strCurrentUtcHour, Toast.LENGTH_SHORT).show());
+                        handler.post(() ->Toast.makeText(context, "Download failed: "+Year+dayOfYear+strCurrentUtcHour, Toast.LENGTH_SHORT).show());
                         Log.d(TAG, preclatestFile.getName() + " has been downloaded Failed.");
                     }
                 }
@@ -262,15 +262,15 @@ public class FtpConnection {
                     try (OutputStream outputStream = Files.newOutputStream(Paths.get(myDir.getPath() + "/" + preclatestFile.getName()))) {
                         boolean success = ftpClient.retrieveFile(remoteFilePath2, outputStream);
                         if (success) {
-                            handler.post(() -> Toast.makeText(context, "精密星历下载成功", Toast.LENGTH_SHORT).show());
+                            handler.post(() -> Toast.makeText(context, "Precise ephemeris downloaded successfully", Toast.LENGTH_SHORT).show());
                             Log.d(TAG, preclatestFile.getName() + " has been downloaded successfully.");
                         }else {
-                            handler.post(() ->Toast.makeText(context, "下载失败", Toast.LENGTH_SHORT).show());
+                            handler.post(() ->Toast.makeText(context, "Download failed", Toast.LENGTH_SHORT).show());
                             Log.d(TAG, preclatestFile.getName() + " has been downloaded Failed.");
                         }
                     }
                 }else{
-                    new Handler(Looper.getMainLooper()).post(() -> Toast.makeText(context, "未找到精密星历文件", Toast.LENGTH_SHORT).show());
+                    new Handler(Looper.getMainLooper()).post(() -> Toast.makeText(context, "Precise ephemeris file not found", Toast.LENGTH_SHORT).show());
                     Log.d(TAG, "No files found in the directory.");
                 }
             }
@@ -295,10 +295,10 @@ public class FtpConnection {
                 try (OutputStream outputStream = Files.newOutputStream(Paths.get(myDir.getPath() + "/" + clklatestFile.getName()))) {
                     boolean success = ftpClient.retrieveFile(remoteFilePath2, outputStream);
                     if (success) {
-                        handler.post(() -> Toast.makeText(context, "钟差文件下载成功", Toast.LENGTH_SHORT).show());
+                        handler.post(() -> Toast.makeText(context, "Clock file downloaded successfully", Toast.LENGTH_SHORT).show());
                         Log.d(TAG, clklatestFile.getName() + " has been downloaded successfully.");
                     }else {
-                        handler.post(() ->Toast.makeText(context, "下载失败", Toast.LENGTH_SHORT).show());
+                        handler.post(() ->Toast.makeText(context, "Download failed", Toast.LENGTH_SHORT).show());
                         Log.d(TAG, clklatestFile.getName() + " has been downloaded Failed.");
                     }
                 }
@@ -318,15 +318,15 @@ public class FtpConnection {
                     try (OutputStream outputStream = Files.newOutputStream(Paths.get(myDir.getPath() + "/" + clklatestFile.getName()))) {
                         boolean success = ftpClient.retrieveFile(remoteFilePath2, outputStream);
                         if (success) {
-                            handler.post(() -> Toast.makeText(context, "钟差文件下载成功", Toast.LENGTH_SHORT).show());
+                            handler.post(() -> Toast.makeText(context, "Clock file downloaded successfully", Toast.LENGTH_SHORT).show());
                             Log.d(TAG, clklatestFile.getName() + " has been downloaded successfully.");
                         }else {
-                            handler.post(() ->Toast.makeText(context, "下载失败", Toast.LENGTH_SHORT).show());
+                            handler.post(() ->Toast.makeText(context, "Download failed", Toast.LENGTH_SHORT).show());
                             Log.d(TAG, clklatestFile.getName() + " has been downloaded Failed.");
                         }
                     }
                 }else{
-                    new Handler(Looper.getMainLooper()).post(() -> Toast.makeText(context, "未找到精密星历文件", Toast.LENGTH_SHORT).show());
+                    new Handler(Looper.getMainLooper()).post(() -> Toast.makeText(context, "Precise ephemeris file not found", Toast.LENGTH_SHORT).show());
                     Log.d(TAG, "No files found in the directory.");
                 }
             }
@@ -382,10 +382,10 @@ public class FtpConnection {
                     boolean success = ftpClient.retrieveFile(remoteFilePath, outputStream);
                     if (success) {
                         FTPFile finalBrdclatestFile = brdclatestFile;
-                        handler.post(() -> Toast.makeText(context, "广播星历下载成功:"+ finalBrdclatestFile.getName(), Toast.LENGTH_SHORT).show());
+                        handler.post(() -> Toast.makeText(context, "Broadcast ephemeris downloaded successfully: "+ finalBrdclatestFile.getName(), Toast.LENGTH_SHORT).show());
                         Log.d(TAG, brdclatestFile.getName() + " has been downloaded successfully.");
                     }else {
-                        handler.post(() ->Toast.makeText(context, "下载失败", Toast.LENGTH_SHORT).show());
+                        handler.post(() ->Toast.makeText(context, "Download failed", Toast.LENGTH_SHORT).show());
                         Log.d(TAG, brdclatestFile.getName() + " has been downloaded Failed.");
                     }
                 }
@@ -406,15 +406,15 @@ public class FtpConnection {
                     try (OutputStream outputStream = Files.newOutputStream(Paths.get(myDir.getPath() + "/" + brdclatestFile.getName()))) {
                         boolean success = ftpClient.retrieveFile(remoteFilePath, outputStream);
                         if (success) {
-                            handler.post(() -> Toast.makeText(context, "广播星历下载成功", Toast.LENGTH_SHORT).show());
+                            handler.post(() -> Toast.makeText(context, "Broadcast ephemeris downloaded successfully", Toast.LENGTH_SHORT).show());
                             Log.d(TAG, brdclatestFile.getName() + " has been downloaded successfully.");
                         }else {
-                            handler.post(() ->Toast.makeText(context, "下载失败", Toast.LENGTH_SHORT).show());
+                            handler.post(() ->Toast.makeText(context, "Download failed", Toast.LENGTH_SHORT).show());
                             Log.d(TAG, brdclatestFile.getName() + " has been downloaded Failed.");
                         }
                     }
                 }else{
-                    new Handler(Looper.getMainLooper()).post(() -> Toast.makeText(context, "未找到广播星历文件", Toast.LENGTH_SHORT).show());
+                    new Handler(Looper.getMainLooper()).post(() -> Toast.makeText(context, "Broadcast ephemeris file not found", Toast.LENGTH_SHORT).show());
                     Log.d(TAG, "No files found in the directory.");
                 }
             }
@@ -426,15 +426,15 @@ public class FtpConnection {
                 try (OutputStream outputStream = Files.newOutputStream(Paths.get(myDir.getPath() + "/" + preclatestFile.getName()))) {
                     boolean success = ftpClient.retrieveFile(remoteFilePath2, outputStream);
                     if (success) {
-                        handler.post(() -> Toast.makeText(context, "精密星历下载成功"+Year+dayOfYear+strCurrentUtcHour, Toast.LENGTH_SHORT).show());
+                        handler.post(() -> Toast.makeText(context, "Precise ephemeris downloaded successfully: "+Year+dayOfYear+strCurrentUtcHour, Toast.LENGTH_SHORT).show());
                         Log.d(TAG, preclatestFile.getName() + " has been downloaded successfully.");
                     }else {
-                        handler.post(() ->Toast.makeText(context, "下载失败"+Year+dayOfYear+strCurrentUtcHour, Toast.LENGTH_SHORT).show());
+                        handler.post(() ->Toast.makeText(context, "Download failed: "+Year+dayOfYear+strCurrentUtcHour, Toast.LENGTH_SHORT).show());
                         Log.d(TAG, preclatestFile.getName() + " has been downloaded Failed.");
                     }
                 }
             } else {
-                new Handler(Looper.getMainLooper()).post(() -> Toast.makeText(context, "未找到精密星历文件"+getgpstweek()+Year+dayOfYear+strCurrentUtcHour, Toast.LENGTH_SHORT).show());
+                new Handler(Looper.getMainLooper()).post(() -> Toast.makeText(context, "Precise ephemeris file not found: "+getgpstweek()+Year+dayOfYear+strCurrentUtcHour, Toast.LENGTH_SHORT).show());
                 Log.d(TAG, "No files found in the directory.");
             }
             // 如果找到最新的精密星历的.gz文件，则下载
@@ -445,10 +445,10 @@ public class FtpConnection {
                 try (OutputStream outputStream = Files.newOutputStream(Paths.get(myDir.getPath() + "/" + clklatestFile.getName()))) {
                     boolean success = ftpClient.retrieveFile(remoteFilePath2, outputStream);
                     if (success) {
-                        handler.post(() -> Toast.makeText(context, "钟差文件下载成功", Toast.LENGTH_SHORT).show());
+                        handler.post(() -> Toast.makeText(context, "Clock file downloaded successfully", Toast.LENGTH_SHORT).show());
                         Log.d(TAG, clklatestFile.getName() + " has been downloaded successfully.");
                     }else {
-                        handler.post(() ->Toast.makeText(context, "下载失败", Toast.LENGTH_SHORT).show());
+                        handler.post(() ->Toast.makeText(context, "Download failed", Toast.LENGTH_SHORT).show());
                         Log.d(TAG, clklatestFile.getName() + " has been downloaded Failed.");
                     }
                 }
@@ -477,7 +477,7 @@ public class FtpConnection {
 //                        }
 //                    }
 //                }else{
-                new Handler(Looper.getMainLooper()).post(() -> Toast.makeText(context, "未找到钟差文件", Toast.LENGTH_SHORT).show());
+                new Handler(Looper.getMainLooper()).post(() -> Toast.makeText(context, "Clock file not found", Toast.LENGTH_SHORT).show());
                 Log.d(TAG, "No files found in the directory.");
 //                }
             }
