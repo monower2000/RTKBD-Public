@@ -8,5 +8,5 @@ Public RTKBD releases.
 ## Latest releases
 
 - [Raw2Rinex 2.2.5](https://github.com/monower2000/RTKBD-Public/releases/tag/raw2rinex-v2.2.5)
-- [RTKBD MyGNSS 1.0.60](https://github.com/monower2000/RTKBD-Public/releases/tag/mygnss-v1.0.60)
+- [Download the latest RTKBD MyGNSS APK](https://github.com/monower2000/RTKBD-Public/releases/latest/download/rtkbd-mygnss-latest.apk) · [release notes](https://github.com/monower2000/RTKBD-Public/releases/latest)
 - [RTKBD Base Universal Firmware 1.2.284](https://github.com/monower2000/RTKBD-Public/releases/tag/v1.2.284)

@@ -6,4 +6,7 @@ The signed APK is published under [GitHub Releases](https://github.com/monower20
 
 ## Latest release
 
-- [MyGNSS v1.0.60](https://github.com/monower2000/RTKBD-Public/releases/tag/mygnss-v1.0.60)
+- [Download the latest MyGNSS APK](https://github.com/monower2000/RTKBD-Public/releases/latest/download/rtkbd-mygnss-latest.apk)
+- [View the latest release notes](https://github.com/monower2000/RTKBD-Public/releases/latest)
+
+The download link stays the same as new versions are published.
