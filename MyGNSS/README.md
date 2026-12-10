@@ -9,9 +9,11 @@ MyGNSS is an Android GNSS receiver and field data logger built around RTKLIB. It
 
 The APK link stays the same when new versions are released.
 
-## User guide
+## বাংলা ভিডিও নির্দেশিকা
 
-- [বাংলা ব্যবহার নির্দেশিকা (PDF)](MyGNSS-User-Guide-BN.pdf)
+- [ভয়েস ও ক্যাপশনসহ ৩৫ সেকেন্ডের ভিডিও](https://github.com/monower2000/RTKBD-Public/releases/latest/download/MyGNSS-Student-Guide-BN.mp4)
+- [ভিডিওর বাংলা ক্যাপশন (SRT)](MyGNSS-Student-Guide-BN.srt)
+- [বিস্তারিত বাংলা ব্যবহার নির্দেশিকা (PDF)](MyGNSS-User-Guide-BN.pdf)
 
 ## Data and limitations
 

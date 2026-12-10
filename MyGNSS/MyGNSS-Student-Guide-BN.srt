@@ -1,0 +1,29 @@
+1
+00:00:00,000 --> 00:00:04,992
+জরিপের শিক্ষার্থী? MyGNSS-এ GNSS অবস্থান দেখুন, পয়েন্ট রেকর্ড
+করুন।
+
+2
+00:00:05,092 --> 00:00:11,428
+Location দিন, খোলা আকাশে যান। Raw input ON রাখুন; C/P সমর্থন,
+RAW মাপের অবস্থা দেখায়।
+
+3
+00:00:11,528 --> 00:00:17,792
+Rover-এ Correction খুলুন। NTRIP profile-এ server, port,
+mountpoint দিন; live তালিকা refresh করুন।
+
+4
+00:00:17,892 --> 00:00:23,844
+Position-এ solution, UTM, accuracy ও map দেখুন। Record-এ সময়
+আর quality ঠিক করুন।
+
+5
+00:00:23,944 --> 00:00:28,312
+Base mode-এ profile বেছে Survey-in বা Fixed ECEF সেট করে Base
+চালু করুন।
+
+6
+00:00:28,412 --> 00:00:35,036
+TCP Server-এর IP:9000-এ solution বা fixed-base RTCM পাঠান। এটি
+শেখার জন্য, পেশাদার জরিপে নয়।
