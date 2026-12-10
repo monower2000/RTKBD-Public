@@ -11,8 +11,9 @@ The APK link stays the same when new versions are released.
 
 ## RTKBD MyGNSS video tutorial
 
-- [বাংলা ভয়েস ও এক লাইনের সাবটাইটেলসহ প্রায় ৩ মিনিটের পোর্ট্রেট টিউটোরিয়াল](https://github.com/monower2000/RTKBD-Public/releases/latest/download/RTKBD-MyGNSS-Video-Tutorial-BN.mp4)
+- [ইংরেজি ভয়েস ও বাংলা–ইংরেজি সাবটাইটেলসহ ভিডিও টিউটোরিয়াল](https://github.com/monower2000/RTKBD-Public/releases/latest/download/RTKBD-MyGNSS-Video-Tutorial-BN.mp4)
 - [বাংলা সাবটাইটেল (SRT)](https://github.com/monower2000/RTKBD-Public/releases/latest/download/RTKBD-MyGNSS-Video-Tutorial-BN.srt)
+- [ইংরেজি সাবটাইটেল (SRT)](https://github.com/monower2000/RTKBD-Public/releases/latest/download/RTKBD-MyGNSS-Video-Tutorial-EN.srt)
 - [বিস্তারিত বাংলা ব্যবহার নির্দেশিকা (PDF)](MyGNSS-User-Guide-BN.pdf)
 - [বিস্তারিত বাংলা ব্যবহার নির্দেশিকা (PDF)](MyGNSS-User-Guide-BN.pdf)
 
