@@ -9,6 +9,10 @@ MyGNSS is an Android GNSS receiver and field data logger built around RTKLIB. It
 
 The APK link stays the same when new versions are released.
 
+## User guide
+
+- [বাংলা ব্যবহার নির্দেশিকা (PDF)](MyGNSS-User-Guide-BN.pdf)
+
 ## Data and limitations
 
 App data is stored under `/storage/emulated/0/RTKBD/MyGNSS`, including profiles and recorded GNSS files. Raw-measurement and carrier-phase support depends on the Android device and its GNSS chipset; solution quality also depends on satellite visibility and correction data.
