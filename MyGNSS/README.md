@@ -1,12 +1,16 @@
 # RTKBD MyGNSS
 
-Android GNSS application releases.
+MyGNSS is an Android GNSS receiver and field data logger built around RTKLIB. It reads raw GNSS measurements from the device and can process positions using SPP, DGPS, or RTK when suitable observations and corrections are available. It supports NTRIP and TCP correction profiles, plus position, skyplot, and recording views.
 
-The signed APK is published under [GitHub Releases](https://github.com/monower2000/RTKBD-Public/releases).
+## Download
 
-## Latest release
+- [Download the latest signed APK](https://github.com/monower2000/RTKBD-Public/releases/latest/download/rtkbd-mygnss-latest.apk)
+- [Latest release notes](https://github.com/monower2000/RTKBD-Public/releases/latest)
 
-- [Download the latest MyGNSS APK](https://github.com/monower2000/RTKBD-Public/releases/latest/download/rtkbd-mygnss-latest.apk)
-- [View the latest release notes](https://github.com/monower2000/RTKBD-Public/releases/latest)
+The APK link stays the same when new versions are released.
 
-The download link stays the same as new versions are published.
+## Data and limitations
+
+App data is stored under `/storage/emulated/0/RTKBD/MyGNSS`, including profiles and recorded GNSS files. Raw-measurement and carrier-phase support depends on the Android device and its GNSS chipset; solution quality also depends on satellite visibility and correction data.
+
+**Educational purpose only; not suitable for professional surveying.**
