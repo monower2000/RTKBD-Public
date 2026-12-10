@@ -1,29 +1,51 @@
 1
-00:00:00,000 --> 00:00:04,992
-জরিপের শিক্ষার্থী? MyGNSS-এ GNSS অবস্থান দেখুন, পয়েন্ট রেকর্ড
-করুন।
+00:00:00,000 --> 00:00:07,492
+উপরে সব পৃষ্ঠায় warning, Raw input ও
+GNSS status bar থাকে। ☰ খুলে common
+পৃষ্ঠা বাছুন; Rover/Base toggle-এ mode
+বদলান।
 
 2
-00:00:05,092 --> 00:00:11,428
-Location দিন, খোলা আকাশে যান। Raw input ON রাখুন; C/P সমর্থন,
-RAW মাপের অবস্থা দেখায়।
+00:00:07,572 --> 00:00:14,968
+Rover mode-এ Correction খুলুন। NTRIP
+profile-এ server, port আর version দিন।
+Profile name mountpoint থেকেই আসে।
 
 3
-00:00:11,528 --> 00:00:17,792
-Rover-এ Correction খুলুন। NTRIP profile-এ server, port,
-mountpoint দিন; live তালিকা refresh করুন।
+00:00:15,048 --> 00:00:22,132
+Refresh করে live mountpoint বাছুন;
+user ও password দিন। Send GGA এবং Auto
+reconnect দরকারমতো tick করে Save করুন।
 
 4
-00:00:17,892 --> 00:00:23,844
-Position-এ solution, UTM, accuracy ও map দেখুন। Record-এ সময়
-আর quality ঠিক করুন।
+00:00:22,212 --> 00:00:30,688
+Position-এ status, UTM, height,
+latitude-longitude ও accuracy দেখুন।
+Gear-এ Min solution, H/V error, Dur,
+Min epochs দিন; Record চাপুন।
 
 5
-00:00:23,944 --> 00:00:28,312
-Base mode-এ profile বেছে Survey-in বা Fixed ECEF সেট করে Base
-চালু করুন।
+00:00:30,768 --> 00:00:37,996
+Base mode-এ Base Station profile
+Configure করুন। Survey-in-এ সময়
+মিনিটে, সর্বোচ্চ error মিটারে দিন;
+Save profile করুন।
 
 6
-00:00:28,412 --> 00:00:35,036
-TCP Server-এর IP:9000-এ solution বা fixed-base RTCM পাঠান। এটি
-শেখার জন্য, পেশাদার জরিপে নয়।
+00:00:38,076 --> 00:00:43,960
+Fixed coordinates বেছে ECEF X, Y, Z
+মিটারে লিখুন। Save করে Base service
+চালু করুন।
+
+7
+00:00:44,040 --> 00:00:50,596
+TCP Server-এ IP, port 9000, client
+count, output দেখুন। Rover-এ GGA,
+fixed Base-এ RTCM যায়।
+
+8
+00:00:50,676 --> 00:00:59,316
+Settings-এ constellation, frequency,
+RTK/AR ও distance unit দেখুন। রেকর্ডে
+দূরত্ব মিটারেই থাকে। শেখার কাজে,
+পেশাদার জরিপে নয়।
