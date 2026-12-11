@@ -1,6 +1,6 @@
 # RTKBD MyGNSS
 
-MyGNSS is an Android GNSS receiver and field data logger built around RTKLIB. It reads raw GNSS measurements from the device and can process positions using SPP, DGPS, or RTK when suitable observations and corrections are available. It supports NTRIP and TCP correction profiles, plus position, skyplot, and recording views.
+MyGNSS is an Android GNSS receiver and field data logger built around RTKLIB. It reads raw GNSS measurements from the device and can process positions using SPP, DGPS, or RTK when suitable observations and corrections are available. It supports NTRIP and TCP correction profiles, plus position, satellite signals, and recording views.
 
 ## Download
 
