@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "manifest_type": "ota",
+  "product": "rtkbd-base-universal-firmware-idf",
+  "version": "1.2.284",
+  "artifact": {
+    "name": "rtkbd-base-idf-1.2.284.bin",
+    "size": 1413728,
+    "sha256": "5d64d4ffac1fdbef88306476e65f8a2d49dafdf989e66a6c9ac03f0513f6bb46",
+    "url": "rtkbd-base-idf-1.2.284.bin"
+  },
+  "target": "universal-esp32-idf",
+  "notes": "OTA application image only; use a board-specific full image for factory provisioning."
+}

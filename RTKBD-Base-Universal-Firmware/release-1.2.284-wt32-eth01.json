@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "manifest_type": "full_flash",
+  "product": "rtkbd-base-universal-firmware-idf",
+  "version": "1.2.284",
+  "target": "esp32",
+  "board": {
+    "marker": "wt32-eth01",
+    "profile": "wt32-eth01",
+    "model": "RTKBD-Wire",
+    "board_type": "WT32-ETH01",
+    "flash_size": "4MB"
+  },
+  "artifact": {
+    "name": "rtkbd-base-idf-full-wt32-eth01-1.2.284.bin",
+    "size": 4194304,
+    "sha256": "42c0b2d29dba5987c8efbbcc0c5ba47b8cf3f77d326a4769797c54a7ecc5fbf2",
+    "url": "rtkbd-base-idf-full-wt32-eth01-1.2.284.bin"
+  },
+  "partitions": [
+    "bootloader",
+    "partition_table",
+    "nvs",
+    "otadata",
+    "app0",
+    "app1",
+    "factory",
+    "logs",
+    "coredump"
+  ]
+}

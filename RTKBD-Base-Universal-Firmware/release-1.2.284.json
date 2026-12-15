@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "product": "rtkbd-base-universal-firmware-idf",
+  "version": "1.2.284",
+  "firmware": "rtkbd-base-idf-1.2.284.bin",
+  "firmwareSha256": "5d64d4ffac1fdbef88306476e65f8a2d49dafdf989e66a6c9ac03f0513f6bb46",
+  "flash_size": "4MB",
+  "fullImages": {
+    "wt32-eth01": {
+      "file": "rtkbd-base-idf-full-wt32-eth01-1.2.284.bin",
+      "board": "wt32-eth01",
+      "sha256": "42c0b2d29dba5987c8efbbcc0c5ba47b8cf3f77d326a4769797c54a7ecc5fbf2",
+      "size": 4194304
+    },
+    "tcall": {
+      "file": "rtkbd-base-idf-full-tcall-1.2.284.bin",
+      "board": "rtkbd-cell-tcall",
+      "sha256": "0727fa1d3fcc665e346a29e8e5d4935d675f49819a0253cc69045d9a31937168",
+      "size": 4194304
+    }
+  }
+}
