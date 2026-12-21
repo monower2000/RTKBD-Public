@@ -17,6 +17,17 @@ full image. Each board directory includes full flash, OTA, manifest, SHA-256
 checksums, and a README. Physical hardware validation is pending, so the
 default OTA manifest continues to advertise 1.2.284.
 
+## CellPlus and unified 1.2.286 preview
+
+The [1.2.286 preview](previews/v1.2.286-preview.1/README.md) adds RTKBD-CellPlus
+on the LilyGO T-A7670X-S3-Standard. It contains full flash, OTA, manifest,
+SHA-256 checksums, and instructions for CellPlus, AirPlus, WT32-ETH01, and
+T-Call. CellPlus uses the A7670G for LTE data through PPP and an external
+LC29H BS on the board's QWUART port. The ESP32 boards continue to share one
+OTA app; the two S3 boards have separate OTA apps because their PSRAM modes
+differ. Hardware validation is pending and the default OTA manifest remains
+on 1.2.284.
+
 ## AirPlus preview
 
 The [AirPlus ESP32-S3 N16R8 prerelease](https://github.com/monower2000/RTKBD-Public/releases/tag/v1.2.284-airplus.1) contains a 16 MB full-flash image, a matching S3 OTA image, a manifest with the nine embedded partition ranges, SHA-256 checksums, and a [release README](airplus/v1.2.284-airplus.1/README.md). Its firmware reports version 1.2.284, but this image was built from RTKBD source commit `df59505` and has not been verified on hardware. Flash the full image at offset `0x0` on an AirPlus board only. The existing 4 MB images and OTA file are for the original ESP32 boards.
