@@ -43,6 +43,15 @@ prerelease includes full flash, OTA, manifest, SHA-256 checksums, and a README
 for each of the four release boards. Battery presence detection still needs
 hardware validation; the default OTA manifest remains on 1.2.284.
 
+## Remote socket capacity preview
+
+The [1.2.292 preview](previews/v1.2.292-preview.1/README.md) increases the
+ESP-IDF lwIP socket budget to 24 and limits local portal clients to five.
+AirPlus logs from 1.2.290 showed remote heartbeat and portal requests failing
+to create sockets while NTRIP and the remote tunnel remained connected. The
+new images leave socket capacity for those concurrent connections. Hardware
+validation is pending; the default OTA manifest remains on 1.2.284.
+
 ## Factory recovery Wi-Fi in 1.2.287 preview
 
 The [1.2.287 preview.3](previews/v1.2.287-preview.3/README.md) adds the fixed
