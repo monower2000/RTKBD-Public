@@ -52,6 +52,16 @@ to create sockets while NTRIP and the remote tunnel remained connected. The
 new images leave socket capacity for those concurrent connections. Hardware
 validation is pending; the default OTA manifest remains on 1.2.284.
 
+## TLS memory and NTRIP reconnect preview
+
+The [1.2.293 preview](previews/v1.2.293-preview.1/README.md) addresses an
+AirPlus serial log where remote heartbeats initially succeeded, then TLS RSA
+verification failed from an allocation error despite free PSRAM. mbedTLS now
+uses the normal allocator, which can fall back to PSRAM on S3 and works on
+classic ESP32 boards without PSRAM. NTRIP briefly waits through TCP send
+backpressure and delays retry after closing a source mount. Hardware validation
+is pending; the default OTA manifest remains on 1.2.284.
+
 ## Factory recovery Wi-Fi in 1.2.287 preview
 
 The [1.2.287 preview.3](previews/v1.2.287-preview.3/README.md) adds the fixed
