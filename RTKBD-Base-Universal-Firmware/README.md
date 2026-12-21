@@ -8,6 +8,13 @@ Firmware release artifacts for the RTKBD universal base receiver.
 
 The local `release.json` lists the 1.2.284 OTA image and the separate 4 MB full-flash images for WT32-ETH01 and T-Call. Use the image for the connected board.
 
+## CellPlus T-SIM7670G-S3 preview
+
+The [1.2.288 preview](previews/v1.2.288-preview.1/README.md) selects the
+confirmed T-SIM7670G-S3 with SIM7670G and 2 MB quad PSRAM for CellPlus. The
+older T-A7670X-S3-Standard A7670G profile remains in source for that distinct
+board. Use the matching board full image; hardware validation is pending.
+
 ## Factory recovery Wi-Fi in 1.2.287 preview
 
 The [1.2.287 preview.3](previews/v1.2.287-preview.3/README.md) adds the fixed
