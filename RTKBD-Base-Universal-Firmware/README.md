@@ -8,6 +8,17 @@ Firmware release artifacts for the RTKBD universal base receiver.
 
 The local `release.json` lists the 1.2.284 OTA image and the separate 4 MB full-flash images for WT32-ETH01 and T-Call. Use the image for the connected board.
 
+## Factory recovery Wi-Fi in 1.2.287 preview
+
+The [1.2.287 preview](previews/v1.2.287-preview.1/README.md) adds the fixed
+`RTKBD-RECOVERY` upstream STA profile with password `12345678` to
+`defaults.json` in each board's factory partition. Slot 0 is read only and
+cannot be disabled or overridden through user Wi-Fi profiles. Older full
+images lack this factory entry, so an OTA update alone will not add it. Flash
+the board-specific full image after backing up settings, or add the upstream
+network to a user slot on an older installation. Hardware validation is
+pending and the default OTA manifest still advertises 1.2.284.
+
 ## Unified 1.2.285 preview
 
 The [1.2.285 preview](previews/v1.2.285-preview.1/README.md) is built from one
