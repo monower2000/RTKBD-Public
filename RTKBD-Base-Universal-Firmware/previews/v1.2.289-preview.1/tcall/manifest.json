@@ -1,0 +1,76 @@
+{
+  "version": "1.2.289",
+  "target": "esp32",
+  "board": "RTKBD-Cell",
+  "profile": "tcall",
+  "flashSize": 4194304,
+  "partitions": {
+    "bootloader": {
+      "offset": 4096,
+      "size": 28672,
+      "sha256": "8c72ac916ef9f4391489abb30fc67f20e8940632f09fbc1ca06cd0fc4295e571"
+    },
+    "partition_table": {
+      "offset": 32768,
+      "size": 4096,
+      "sha256": "7b2d741917f0892e12172487ddc7c6e57e2a16ebabfc635d61bb6043f0018ef2"
+    },
+    "nvs": {
+      "offset": 36864,
+      "size": 20480,
+      "sha256": "1f55ffcddc1fce4d4ab43d09da1f8e58730a19bf3aadd78331c3eaaa8b9b4410"
+    },
+    "otadata": {
+      "offset": 57344,
+      "size": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    "app0": {
+      "offset": 65536,
+      "size": 1900544,
+      "sha256": "5c4cf050f148a1a52e156d081d2bed1198e3e62f9404cbcd73a6174350d81dd8"
+    },
+    "app1": {
+      "offset": 1966080,
+      "size": 1900544,
+      "sha256": "5c4cf050f148a1a52e156d081d2bed1198e3e62f9404cbcd73a6174350d81dd8"
+    },
+    "factory": {
+      "offset": 3997696,
+      "size": 65536,
+      "sha256": "a4855df2a27a545043dc9bc6c7361133b845d407f517954966f868a3eebc5354"
+    },
+    "logs": {
+      "offset": 4063232,
+      "size": 65536,
+      "sha256": "7a9b08ef8bc87d10bd28a8313f3275adce0a5f76d86a51f3f592edaa543eee81"
+    },
+    "coredump": {
+      "offset": 4128768,
+      "size": 65536,
+      "sha256": "71189f7fb6aed638640078fba3a35fda6c39c8962e74dcc75935aac948da9063"
+    }
+  },
+  "boardSha256": "0782a5e917aec002fc372ecb68654a4065dcb49dc6596a7a985b36eaf9094cdc",
+  "factoryDefaultsSha256": "8065be33fb331792bbc1da12dfba24294897b2d3ff639311691a8780e37957e8",
+  "erasedRanges": [
+    {
+      "offset": 3866624,
+      "size": 131072
+    }
+  ],
+  "fullImage": {
+    "file": "rtkbd-base-idf-full-tcall-1.2.289-preview.1.bin",
+    "size": 4194304,
+    "sha256": "6f794c62b6bc59f6ddb0724d3f16acde57e27555c7b990190b6364d8d9c87a40"
+  },
+  "otaImage": {
+    "file": "rtkbd-base-idf-ota-esp32-1.2.289-preview.1.bin",
+    "size": 1465168,
+    "sha256": "7cdcac506026044c231a763efb582eb23553b8af52d103d7c7b25d1853cd40dc"
+  },
+  "sourceCommit": "94092fa51dd0e10eaaf66f1ef08d8a9a7d841887",
+  "espIdfVersion": "5.2.5",
+  "releaseTag": "v1.2.289-preview.1",
+  "hardwareValidation": "pending"
+}

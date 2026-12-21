@@ -10,10 +10,21 @@ The local `release.json` lists the 1.2.284 OTA image and the separate 4 MB full-
 
 ## CellPlus T-SIM7670G-S3 preview
 
-The [1.2.288 preview](previews/v1.2.288-preview.1/README.md) selects the
-confirmed T-SIM7670G-S3 with SIM7670G and 2 MB quad PSRAM for CellPlus. The
-older T-A7670X-S3-Standard A7670G profile remains in source for that distinct
-board. Use the matching board full image; hardware validation is pending.
+The [1.2.288 preview](previews/v1.2.288-preview.1/README.md) contains a
+T-SIM7670G-S3 SIM7670G variant. It is not the image for an A7670G board.
+Use the matching board full image; hardware validation is pending.
+
+## CellPlus A7670G wiring preview
+
+The [1.2.289 preview](previews/v1.2.289-preview.1/README.md) selects the
+T-A7670X-S3-Standard with A7670G and 2 MB quad PSRAM as the CellPlus release
+board. LilyGO's schematic confirms modem UART GPIO5/4, DTR/RING GPIO7/6,
+PWRKEY GPIO46, and the four-pin QWIIC UART CN5 on GPIO44/43 for the LC29H.
+GPIO48/45 and PPS GPIO17 belong to the separate GPS shield header J3.
+Modem RTS/CTS shares GPIO48/45 and is disabled in firmware; the application
+console uses ESP-USB Serial/JTAG because QWIIC UART shares UART0 pads.
+The portal now shows the A7670G PWRKEY polarity correctly. Hardware validation
+is pending.
 
 ## Factory recovery Wi-Fi in 1.2.287 preview
 
