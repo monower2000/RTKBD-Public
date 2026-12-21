@@ -8,6 +8,15 @@ Firmware release artifacts for the RTKBD universal base receiver.
 
 The local `release.json` lists the 1.2.284 OTA image and the separate 4 MB full-flash images for WT32-ETH01 and T-Call. Use the image for the connected board.
 
+## Unified 1.2.285 preview
+
+The [1.2.285 preview](previews/v1.2.285-preview.1/README.md) is built from one
+ESP-IDF source commit. WT32-ETH01 and T-Call share an identical ESP32 OTA app
+and have board-specific full images; AirPlus uses an ESP32-S3 app and a 16 MB
+full image. Each board directory includes full flash, OTA, manifest, SHA-256
+checksums, and a README. Physical hardware validation is pending, so the
+default OTA manifest continues to advertise 1.2.284.
+
 ## AirPlus preview
 
 The [AirPlus ESP32-S3 N16R8 prerelease](https://github.com/monower2000/RTKBD-Public/releases/tag/v1.2.284-airplus.1) contains a 16 MB full-flash image, a matching S3 OTA image, a manifest with the nine embedded partition ranges, SHA-256 checksums, and a [release README](airplus/v1.2.284-airplus.1/README.md). Its firmware reports version 1.2.284, but this image was built from RTKBD source commit `df59505` and has not been verified on hardware. Flash the full image at offset `0x0` on an AirPlus board only. The existing 4 MB images and OTA file are for the original ESP32 boards.

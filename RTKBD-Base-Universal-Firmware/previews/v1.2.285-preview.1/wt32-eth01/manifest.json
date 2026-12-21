@@ -1,0 +1,76 @@
+{
+  "version": "1.2.285",
+  "target": "esp32",
+  "board": "RTKBD-Wire",
+  "profile": "wt32-eth01",
+  "flashSize": 4194304,
+  "partitions": {
+    "bootloader": {
+      "offset": 4096,
+      "size": 28672,
+      "sha256": "05760a715d3ee6be9ad0621687f923bf4e3bb5eccb934a0afd648633777bd786"
+    },
+    "partition_table": {
+      "offset": 32768,
+      "size": 4096,
+      "sha256": "7b2d741917f0892e12172487ddc7c6e57e2a16ebabfc635d61bb6043f0018ef2"
+    },
+    "nvs": {
+      "offset": 36864,
+      "size": 20480,
+      "sha256": "1f55ffcddc1fce4d4ab43d09da1f8e58730a19bf3aadd78331c3eaaa8b9b4410"
+    },
+    "otadata": {
+      "offset": 57344,
+      "size": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    "app0": {
+      "offset": 65536,
+      "size": 1900544,
+      "sha256": "9484218e351cae10b4c5dcb419f1fc16ffdf0611f8ae0df15f67de3a56f2fee2"
+    },
+    "app1": {
+      "offset": 1966080,
+      "size": 1900544,
+      "sha256": "9484218e351cae10b4c5dcb419f1fc16ffdf0611f8ae0df15f67de3a56f2fee2"
+    },
+    "factory": {
+      "offset": 3997696,
+      "size": 65536,
+      "sha256": "8b8fce8697bbf80af80e88fb0b0bc46a319a23d5bf25e2f665325f2daeffb04e"
+    },
+    "logs": {
+      "offset": 4063232,
+      "size": 65536,
+      "sha256": "7a9b08ef8bc87d10bd28a8313f3275adce0a5f76d86a51f3f592edaa543eee81"
+    },
+    "coredump": {
+      "offset": 4128768,
+      "size": 65536,
+      "sha256": "71189f7fb6aed638640078fba3a35fda6c39c8962e74dcc75935aac948da9063"
+    }
+  },
+  "boardSha256": "b3d768d2f709c8401c3889de31c81e9359583072b45ea391a3126c8e1b23c334",
+  "factoryDefaultsSha256": "fdaa2dbf3777f86c9eb2f8f6fee3eae88b65431173ce5fe2002c0e36febe115e",
+  "erasedRanges": [
+    {
+      "offset": 3866624,
+      "size": 131072
+    }
+  ],
+  "fullImage": {
+    "file": "rtkbd-base-idf-full-wt32-eth01-1.2.285-preview.1.bin",
+    "size": 4194304,
+    "sha256": "a9fbab52f6f3d86179049c05e2a49cf8fe4f09691b2653388c61eb658b1d0dd6"
+  },
+  "otaImage": {
+    "file": "rtkbd-base-idf-ota-esp32-1.2.285-preview.1.bin",
+    "size": 1390576,
+    "sha256": "ada2b35d38cd672f425257a16aef5061675cdfccee971266b7d66b737b584e9b"
+  },
+  "sourceCommit": "9579fcd32ebfe3f3aecfb263820836032a8f4c77",
+  "espIdfVersion": "5.2.5",
+  "releaseTag": "v1.2.285-preview.1",
+  "hardwareValidation": "pending"
+}
