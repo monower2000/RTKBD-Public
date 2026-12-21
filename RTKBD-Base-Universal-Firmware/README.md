@@ -34,6 +34,15 @@ the tunnel when remote credentials are unavailable. The in-code fallback DNS
 addresses remain 1.1.1.1 and 8.8.8.8 when DHCP provides no DNS address.
 Physical network testing is pending.
 
+## CellPlus solar status preview
+
+The [1.2.291 preview](previews/v1.2.291-preview.1/README.md) shows CellPlus
+solar input in Battery Status. When solar input is detected and battery sense
+voltage is near zero, the same row flashes red "No battery". The 1.2.291
+prerelease includes full flash, OTA, manifest, SHA-256 checksums, and a README
+for each of the four release boards. Battery presence detection still needs
+hardware validation; the default OTA manifest remains on 1.2.284.
+
 ## Factory recovery Wi-Fi in 1.2.287 preview
 
 The [1.2.287 preview.3](previews/v1.2.287-preview.3/README.md) adds the fixed
