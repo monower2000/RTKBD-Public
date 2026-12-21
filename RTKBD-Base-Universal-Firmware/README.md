@@ -62,6 +62,15 @@ classic ESP32 boards without PSRAM. NTRIP briefly waits through TCP send
 backpressure and delays retry after closing a source mount. Hardware validation
 is pending; the default OTA manifest remains on 1.2.284.
 
+## Concurrent remote HTTP preview
+
+The [1.2.294 preview](previews/v1.2.294-preview.1/README.md) removes the
+shared HTTP mutex that made portal requests return 503 during heartbeats. It
+extends remote tunnel response sends to nine seconds and waits 20 seconds
+after a NTRIP source closes before retrying the mount. Each board includes
+full flash, OTA, manifest, checksums, and README. Hardware validation is
+pending; the default OTA manifest remains on 1.2.284.
+
 ## Factory recovery Wi-Fi in 1.2.287 preview
 
 The [1.2.287 preview.3](previews/v1.2.287-preview.3/README.md) adds the fixed
