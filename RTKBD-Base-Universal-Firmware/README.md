@@ -10,7 +10,7 @@ The local `release.json` lists the 1.2.284 OTA image and the separate 4 MB full-
 
 ## Factory recovery Wi-Fi in 1.2.287 preview
 
-The [1.2.287 preview.2](previews/v1.2.287-preview.2/README.md) adds the fixed
+The [1.2.287 preview.3](previews/v1.2.287-preview.3/README.md) adds the fixed
 `RTKBD-RECOVERY` upstream STA profile with password `12345678` to
 the identical `defaults.json` in every board's factory partition. Each board
 keeps its hardware identity in a separate `board.json`. Slot 0 is read only and
