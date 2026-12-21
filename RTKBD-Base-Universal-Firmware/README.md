@@ -24,3 +24,17 @@ Every new board firmware publication must include exactly these deliverables:
 
 Verify all checksums and partition ranges before publishing. Keep individual
 partition payload archives out of firmware publications.
+
+## MCU-aware OTA manifest
+
+The shared [OTA manifest](ota-manifest.json) selects an application image by
+ESP-IDF chip target, physical flash size, and optional board profile. The
+original ESP32 builds use the 4 MB partition table with two 1,856 KB OTA
+slots. AirPlus uses the ESP32-S3 16 MB table with two 8,064 KB OTA slots. Both
+tables have the same partition names and roles. The application source is
+shared, but each MCU target needs its own compiled image.
+
+The currently published 1.2.284 T-Call full image contains an application
+different from the standalone ESP32 OTA file. The shared manifest therefore
+limits that OTA file to WT32-ETH01 until a common ESP32 application image has
+been validated for both boards.

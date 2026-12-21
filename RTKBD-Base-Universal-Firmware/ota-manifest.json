@@ -1,0 +1,25 @@
+{
+  "format": 2,
+  "product": "rtkbd-base-universal-firmware-idf",
+  "images": [
+    {
+      "target": "esp32",
+      "flashSize": 4194304,
+      "board": "wt32-eth01",
+      "version": "1.2.284",
+      "size": 1413728,
+      "sha256": "5d64d4ffac1fdbef88306476e65f8a2d49dafdf989e66a6c9ac03f0513f6bb46",
+      "url": "https://github.com/monower2000/RTKBD-Public/releases/download/v1.2.284/rtkbd-base-idf-1.2.284.bin"
+    },
+    {
+      "target": "esp32s3",
+      "flashSize": 16777216,
+      "board": "esp32-s3",
+      "version": "1.2.284",
+      "size": 1271504,
+      "sha256": "e924ba18e36886f94c26bc2266508d878316a3e045998b993f6e6cb19c23c272",
+      "url": "https://raw.githubusercontent.com/monower2000/RTKBD-Public/v1.2.284-airplus.1/RTKBD-Base-Universal-Firmware/airplus/v1.2.284-airplus.1/rtkbd-base-idf-ota-airplus-1.2.284-preview.1.bin",
+      "channel": "prerelease"
+    }
+  ]
+}
