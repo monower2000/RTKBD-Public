@@ -72,5 +72,15 @@
   },
   "board_profile_sha256": "6fa8091de85adf33861139325fb2bac9e3d63027a1f46f42767781c2856a25d1",
   "defaults_sha256": "ca308a0be20baaa469198934ae2bb0f03d5b140dfa5e83643565a08569cf7a53",
-  "partition_data": "embedded_in_full_image"
+  "partition_data": "embedded_in_full_image",
+  "ota": {
+    "name": "rtkbd-base-idf-ota-airplus-1.2.284-preview.1.bin",
+    "size": 1271504,
+    "sha256": "e924ba18e36886f94c26bc2266508d878316a3e045998b993f6e6cb19c23c272",
+    "url": "rtkbd-base-idf-ota-airplus-1.2.284-preview.1.bin",
+    "target": "esp32s3",
+    "board": "RTKBD-AirPlus"
+  },
+  "readme": "README.md",
+  "checksums": "SHA256SUMS-airplus-1.2.284-preview.1"
 }
