@@ -83,12 +83,11 @@ default OTA manifest remains on 1.2.284.
 
 ## Circular logs and network retry preview
 
-The [1.2.296 preview.4](previews/v1.2.296-preview.4/README.md) retains the 4 KB
-circular log and TCP keepalive diagnostics, and queues complete RTCM source frames
-across temporary TCP send backpressure. It resumes queued bytes from the NTRIP
-task instead of reconnecting on `EAGAIN`. A bounded 16 KB queue triggers reconnect
-only when it fills or TCP reports a fatal error. Hardware validation is pending;
-default OTA remains 1.2.284. Previews .1, .2, and .3 are superseded.
+The [1.2.296 preview.5](previews/v1.2.296-preview.5/README.md) retains the 4 KB
+circular log and queued TCP backpressure fix. It also reconnects if a pending NTRIP
+transmit backlog remains for two minutes, or if TCP reports a fatal error / the
+16 KB queue fills. That bounds recovery when the stack accepts no further progress.
+Hardware validation is pending; default OTA remains 1.2.284. Previews .1–.4 are superseded.
 
 ## Factory recovery Wi-Fi in 1.2.287 preview
 
