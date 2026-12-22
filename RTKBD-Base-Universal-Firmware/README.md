@@ -81,6 +81,16 @@ from earlier partition tables requires a board-specific full flash, which
 erases saved settings and previous logs. Hardware validation is pending; the
 default OTA manifest remains on 1.2.284.
 
+## Circular logs and network retry preview
+
+The [1.2.296 preview](previews/v1.2.296-preview.1/README.md) adds a 4 KB
+sector ring to every board. When full, it erases one sector at a time and
+continues recording. Local downloads and heartbeat delivery follow retained
+records in chronological order. The first boot with this format clears the
+previous linear log data once. This version also queries fallback DNS servers
+after caster probe failures and backs off repeated probe and heartbeat errors.
+Hardware validation is pending; default OTA remains 1.2.284.
+
 ## Factory recovery Wi-Fi in 1.2.287 preview
 
 The [1.2.287 preview.3](previews/v1.2.287-preview.3/README.md) adds the fixed
