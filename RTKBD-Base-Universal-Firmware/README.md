@@ -83,13 +83,14 @@ default OTA manifest remains on 1.2.284.
 
 ## Circular logs and network retry preview
 
-The [1.2.296 preview](previews/v1.2.296-preview.1/README.md) adds a 4 KB
+The [1.2.296 preview.2](previews/v1.2.296-preview.2/README.md) adds a 4 KB
 sector ring to every board. When full, it erases one sector at a time and
 continues recording. Local downloads and heartbeat delivery follow retained
 records in chronological order. The first boot with this format clears the
-previous linear log data once. This version also queries fallback DNS servers
-after caster probe failures and backs off repeated probe and heartbeat errors.
-Hardware validation is pending; default OTA remains 1.2.284.
+previous linear log data once. Preview.2 fixes a sector-boundary bug in the
+initial preview. It also probes fallback DNS servers after caster probe
+failures and backs off repeated probe and heartbeat errors. Hardware validation
+is pending; default OTA remains 1.2.284. The initial preview is superseded.
 
 ## Factory recovery Wi-Fi in 1.2.287 preview
 
