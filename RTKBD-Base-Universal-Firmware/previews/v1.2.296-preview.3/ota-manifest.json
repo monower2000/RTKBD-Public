@@ -1,0 +1,39 @@
+{
+  "format": 2,
+  "product": "rtkbd-base-universal-firmware-idf",
+  "version": "1.2.296",
+  "releaseTag": "v1.2.296-preview.3",
+  "sourceCommit": "a4523eba66a69cfa63d1b7eea5ef779b3e712929",
+  "channel": "prerelease",
+  "images": [
+    {
+      "target": "esp32",
+      "flashSize": 4194304,
+      "version": "1.2.296",
+      "size": 1475120,
+      "sha256": "948e116a12d638c337fdd201cba126d3026752228c45c613cf2fd1966e545550",
+      "url": "https://raw.githubusercontent.com/monower2000/RTKBD-Public/v1.2.296-preview.3/RTKBD-Base-Universal-Firmware/previews/v1.2.296-preview.3/wt32-eth01/rtkbd-base-idf-ota-esp32-1.2.296-preview.3.bin",
+      "channel": "prerelease"
+    },
+    {
+      "target": "esp32s3",
+      "flashSize": 16777216,
+      "version": "1.2.296",
+      "size": 1356304,
+      "sha256": "0bfbe269256022e641f38cd30993d59a19ca3ca7f79da0cb24019a9ce89cbd3c",
+      "url": "https://raw.githubusercontent.com/monower2000/RTKBD-Public/v1.2.296-preview.3/RTKBD-Base-Universal-Firmware/previews/v1.2.296-preview.3/airplus/rtkbd-base-idf-ota-esp32s3-airplus-1.2.296-preview.3.bin",
+      "channel": "prerelease",
+      "board": "esp32-s3"
+    },
+    {
+      "target": "esp32s3",
+      "flashSize": 16777216,
+      "version": "1.2.296",
+      "size": 1345536,
+      "sha256": "dcd168bf0baaf20f28fd991a3fbab08787cbec602f66b7bae89e3faccbd0b352",
+      "url": "https://raw.githubusercontent.com/monower2000/RTKBD-Public/v1.2.296-preview.3/RTKBD-Base-Universal-Firmware/previews/v1.2.296-preview.3/cellplus/rtkbd-base-idf-ota-esp32s3-cellplus-1.2.296-preview.3.bin",
+      "channel": "prerelease",
+      "board": "t-a7670x-s3-standard"
+    }
+  ]
+}
