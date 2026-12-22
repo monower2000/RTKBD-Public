@@ -1,0 +1,71 @@
+{
+  "version": "1.2.297",
+  "target": "esp32s3",
+  "board": "RTKBD-AirPlus",
+  "profile": "esp32-s3",
+  "flashSize": 16777216,
+  "partitions": {
+    "bootloader": {
+      "offset": 0,
+      "size": 32768,
+      "sha256": "919faf60674cb508366afe8269d1e09469c6a0fdf1b37c35a29d7943b0c91342"
+    },
+    "partition_table": {
+      "offset": 32768,
+      "size": 4096,
+      "sha256": "b394a6756d5f256d04bc6cd562d9a6451f1530e9d94bb0b9e9fb32d951623bba"
+    },
+    "nvs": {
+      "offset": 36864,
+      "size": 20480,
+      "sha256": "1f55ffcddc1fce4d4ab43d09da1f8e58730a19bf3aadd78331c3eaaa8b9b4410"
+    },
+    "otadata": {
+      "offset": 57344,
+      "size": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    "app0": {
+      "offset": 65536,
+      "size": 1900544,
+      "sha256": "d28ee75055b360cb210bb13e35fcb36347dbc3e649841487a6163be5ba924107"
+    },
+    "app1": {
+      "offset": 1966080,
+      "size": 1900544,
+      "sha256": "d28ee75055b360cb210bb13e35fcb36347dbc3e649841487a6163be5ba924107"
+    },
+    "factory": {
+      "offset": 3866624,
+      "size": 65536,
+      "sha256": "d760562ac38c5fac0aa620cfafeee37e8946775a4dcffa7887e65f13f5f09d74"
+    },
+    "coredump": {
+      "offset": 3932160,
+      "size": 65536,
+      "sha256": "71189f7fb6aed638640078fba3a35fda6c39c8962e74dcc75935aac948da9063"
+    },
+    "logs": {
+      "offset": 3997696,
+      "size": 12779520,
+      "sha256": "740860754856717394fca541093551e9b4b16e768c68d5da63ebda3c61a922a6"
+    }
+  },
+  "boardSha256": "ac5d5b8dd9b79e0de4256bb3ad647129b3a2725bc8095ba636c9c96277561bf8",
+  "factoryDefaultsSha256": "8065be33fb331792bbc1da12dfba24294897b2d3ff639311691a8780e37957e8",
+  "erasedRanges": [],
+  "fullImage": {
+    "file": "rtkbd-base-idf-full-airplus-1.2.297-preview.2.bin",
+    "size": 16777216,
+    "sha256": "2435ae25a106ddacff2d279c04dc87383ec31c3638bf72276675b62f1bd4dbf4"
+  },
+  "otaImage": {
+    "file": "rtkbd-base-idf-ota-esp32s3-airplus-1.2.297-preview.2.bin",
+    "size": 1357456,
+    "sha256": "9f320827d907e3f83cacac4f77daf2bc6bd3943a7fd5f0c045a908e5a95bb93c"
+  },
+  "sourceCommit": "2dc9d02d6031f6089ba7a91b771fda79dd4559f5",
+  "espIdfVersion": "5.2.5",
+  "releaseTag": "v1.2.297-preview.2",
+  "hardwareValidation": "pending"
+}
