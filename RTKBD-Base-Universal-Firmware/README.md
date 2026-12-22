@@ -71,6 +71,16 @@ after a NTRIP source closes before retrying the mount. Each board includes
 full flash, OTA, manifest, checksums, and README. Hardware validation is
 pending; the default OTA manifest remains on 1.2.284.
 
+## Expanded persistent logs preview
+
+The [1.2.295 preview](previews/v1.2.295-preview.1/README.md) gives every
+board the same partition offsets and sizes except logs. WT32-ETH01 and
+T-Call have 192 KB of logs; AirPlus and CellPlus have 12,480 KB. The local
+portal streams the complete log without the old 32 KB export cap. Migrating
+from earlier partition tables requires a board-specific full flash, which
+erases saved settings and previous logs. Hardware validation is pending; the
+default OTA manifest remains on 1.2.284.
+
 ## Factory recovery Wi-Fi in 1.2.287 preview
 
 The [1.2.287 preview.3](previews/v1.2.287-preview.3/README.md) adds the fixed
