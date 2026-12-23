@@ -1,0 +1,71 @@
+{
+  "version": "1.2.302",
+  "target": "esp32s3",
+  "board": "RTKBD-CellPlus",
+  "profile": "t-a7670x-s3-standard",
+  "flashSize": 16777216,
+  "partitions": {
+    "bootloader": {
+      "offset": 0,
+      "size": 32768,
+      "sha256": "efabda0b58a7474da8a70275876826a7553b7c89bc3e4dc0d556c340ec90aa05"
+    },
+    "partition_table": {
+      "offset": 32768,
+      "size": 4096,
+      "sha256": "b394a6756d5f256d04bc6cd562d9a6451f1530e9d94bb0b9e9fb32d951623bba"
+    },
+    "nvs": {
+      "offset": 36864,
+      "size": 20480,
+      "sha256": "1f55ffcddc1fce4d4ab43d09da1f8e58730a19bf3aadd78331c3eaaa8b9b4410"
+    },
+    "otadata": {
+      "offset": 57344,
+      "size": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    "app0": {
+      "offset": 65536,
+      "size": 1900544,
+      "sha256": "306217747e64307c855c8e13aebd182eca7608cd29dd368581ae0996079adaa1"
+    },
+    "app1": {
+      "offset": 1966080,
+      "size": 1900544,
+      "sha256": "306217747e64307c855c8e13aebd182eca7608cd29dd368581ae0996079adaa1"
+    },
+    "factory": {
+      "offset": 3866624,
+      "size": 65536,
+      "sha256": "8ffecba2396cf08c74d99c85afaf1a4e259aafeacb8629597d502b1ccd6fae7d"
+    },
+    "coredump": {
+      "offset": 3932160,
+      "size": 65536,
+      "sha256": "71189f7fb6aed638640078fba3a35fda6c39c8962e74dcc75935aac948da9063"
+    },
+    "logs": {
+      "offset": 3997696,
+      "size": 12779520,
+      "sha256": "740860754856717394fca541093551e9b4b16e768c68d5da63ebda3c61a922a6"
+    }
+  },
+  "boardSha256": "3627ff4835a041f8272eea142f07dc0ab21ea927f29144daedefd7a7fdf14936",
+  "factoryDefaultsSha256": "7f18a7a0cf84430b07eedad7195177824173d589d1fab9850dd842792ae4a9a1",
+  "erasedRanges": [],
+  "fullImage": {
+    "file": "rtkbd-base-idf-full-cellplus-1.2.302.bin",
+    "size": 16777216,
+    "sha256": "59c8f16fbf4acef55148cc41c378184bfdf2a40939aa1291bde6612e1ef336af"
+  },
+  "otaImage": {
+    "file": "rtkbd-base-idf-ota-esp32s3-cellplus-1.2.302.bin",
+    "size": 1324496,
+    "sha256": "3cd3f93a4388c4c55f7d9f4d0c6f1589e73b59b9c9aecf134b01a5cc2c40acfe"
+  },
+  "sourceCommit": "937e48567e551fd049ba42f94975119dce7d863a",
+  "espIdfVersion": "5.2.5",
+  "releaseTag": "v1.2.302",
+  "hardwareValidation": "pending"
+}
