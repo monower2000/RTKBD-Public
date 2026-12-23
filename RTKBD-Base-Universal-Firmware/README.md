@@ -21,7 +21,7 @@ The [v1.2.298 stable release](https://github.com/monower2000/RTKBD-Public/releas
 
 Use the OTA only on the matching board profile with a compatible installed partition layout. Full flashing erases saved settings and logs; review the board manifest and back up configuration first.
 
-## Recent preview updates
+## Retained previews
 
 | Update | Summary | Preview details |
 | --- | --- | --- |
@@ -29,10 +29,6 @@ Use the OTA only on the matching board profile with a compatible installed parti
 | 1.2.297 | One-frame NTRIP backpressure; OTA and full-flash images | [README](previews/v1.2.297-preview.2/README.md) |
 
 The stable release uses the build previously published as preview 1.2.298-preview.1. Hardware validation remains pending. The source is built with ESP-IDF 5.2.5.
-
-## Archived full-flash package
-
-The [1.2.284 release](https://github.com/monower2000/RTKBD-Public/releases/tag/v1.2.284) retains classic ESP32 full-flash images and an older OTA image. Root `release.json` and `SHA256SUMS` are the archived 1.2.284 package metadata/checksums; use the 1.2.298 OTA manifest above for current updates.
 
 ## MCU-aware OTA manifest
 
