@@ -1,0 +1,16 @@
+{
+  "version": "1.2.298",
+  "board": "RTKBD-AirPlus",
+  "profile": "esp32-s3",
+  "target": "esp32s3",
+  "flashSize": 16777216,
+  "otaImage": {
+    "file": "rtkbd-base-idf-ota-esp32s3-airplus-1.2.298.bin",
+    "size": 1329632,
+    "sha256": "5ce0cc4f8222a02efe2135bb3f2d37e33124f9da056997e64397519b75ce06cf"
+  },
+  "sourceCommit": "1884834011efaf2c61bee89ac8e254b934b4885b",
+  "espIdfVersion": "5.2.5",
+  "releaseTag": "v1.2.298",
+  "hardwareValidation": "pending"
+}
