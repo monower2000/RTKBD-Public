@@ -3,7 +3,7 @@
   "product": "rtkbd-base-universal-firmware-idf",
   "version": "1.2.298",
   "releaseTag": "v1.2.298",
-  "sourceCommit": "1884834011efaf2c61bee89ac8e254b934b4885b",
+  "sourceCommit": "9e32a8d4f53c3270e9bd7ba7c097b8880b31d90b",
   "channel": "stable",
   "images": [
     {
