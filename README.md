@@ -9,5 +9,5 @@ Public RTKBD releases.
 
 - [Download Raw2Rinex 2.2.6 APK](https://github.com/monower2000/RTKBD-Public/releases/download/raw2rinex-v2.2.6/Raw2Rinex-2.2.6-release.apk) · [release notes and other APKs](https://github.com/monower2000/RTKBD-Public/releases/tag/raw2rinex-v2.2.6)
 - [Download RTKBD MyGNSS 1.0.114 APK](https://github.com/monower2000/RTKBD-Public/releases/download/mygnss-v1.0.114/rtkbd-mygnss-latest.apk) · [release notes](https://github.com/monower2000/RTKBD-Public/releases/tag/mygnss-v1.0.114)
-- [RTKBD Base Universal Firmware 1.2.298](https://github.com/monower2000/RTKBD-Public/releases/tag/v1.2.298)
+- [Download RTKBD Base Universal Firmware 1.2.298](https://github.com/monower2000/RTKBD-Public/releases/tag/v1.2.298)
 - [RTKBD ESP-IDF 1.2.298 OTA-only preview](https://github.com/monower2000/RTKBD-Public/releases/tag/v1.2.298-preview.1)
