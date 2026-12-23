@@ -1,0 +1,20 @@
+{
+  "version": "1.2.301",
+  "board": "RTKBD-Air / RTKBD-Wire / RTKBD-Cell",
+  "target": "esp32",
+  "flashSize": 4194304,
+  "otaImage": {
+    "file": "rtkbd-base-idf-ota-esp32-1.2.301.bin",
+    "size": 1452816,
+    "sha256": "7f12e4544bbb404f6df9f81db3d34af76170efefdb87c3a310dda6d12c238a05"
+  },
+  "sourceCommit": "df73122cece503515bf870aa31e99144796f4cf4",
+  "espIdfVersion": "5.2.5",
+  "releaseTag": "v1.2.301",
+  "hardwareValidation": "pending",
+  "profiles": [
+    "esp32",
+    "wt32-eth01",
+    "tcall"
+  ]
+}

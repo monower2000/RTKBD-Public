@@ -1,0 +1,28 @@
+{
+  "format": 2,
+  "product": "rtkbd-base-universal-firmware-idf",
+  "version": "1.2.301",
+  "releaseTag": "v1.2.301",
+  "channel": "stable",
+  "otaManifest": "ota-manifest.json",
+  "sourceCommit": "df73122cece503515bf870aa31e99144796f4cf4",
+  "espIdfVersion": "5.2.5",
+  "hardwareValidation": "pending",
+  "boards": {
+    "air": {
+      "manifest": "classic/air/manifest.json"
+    },
+    "wire": {
+      "manifest": "classic/wire/manifest.json"
+    },
+    "cell": {
+      "manifest": "classic/cell/manifest.json"
+    },
+    "airplus": {
+      "manifest": "s3/airplus/manifest.json"
+    },
+    "cellplus": {
+      "manifest": "s3/cellplus/manifest.json"
+    }
+  }
+}
