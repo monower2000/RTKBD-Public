@@ -1,8 +1,8 @@
-89815e095cbfdcfcfa77396e52ee7ef100f6acb4cdbdb5d097dd74063015b4fd  README.md
-523d06a3879c93f84574b0df7d457d05e234744ec77b3402dfe556a2c464b79e  airplus/manifest.json
-5ce0cc4f8222a02efe2135bb3f2d37e33124f9da056997e64397519b75ce06cf  airplus/rtkbd-base-idf-ota-esp32s3-airplus-1.2.298-preview.1.bin
-a73090fc01cfbc4860b40a052b244e038b169afad1dbf7e336e4f7d2f8dcbeab  cellplus/manifest.json
-ac4384251bfdb51c12372dbb0f9aa9707fc8f7c40bde3ad5bcb690d4273a71ab  cellplus/rtkbd-base-idf-ota-esp32s3-cellplus-1.2.298-preview.1.bin
-054589a6f82c91dbd8433593d3269a5f2aee5b5f44ce71f44f0eca1f9cbecc4c  esp32/manifest.json
-4bc4fe6fa763089ebefee70c6cc2a82977cd7ce5d9d317bfb3f94592d5348832  esp32/rtkbd-base-idf-ota-esp32-1.2.298-preview.1.bin
-08d15aac8ff06fd45aab1e6c46d3ffd50113ffc14bf7f1ae2757b9ac6be1823d  ota-manifest.json
+92645c5bc9e276ac13dc4c2cb43d066137d3b419f51a768d40f75c230d59a5a3  README.md
+054589a6f82c91dbd8433593d3269a5f2aee5b5f44ce71f44f0eca1f9cbecc4c  classic/manifest.json
+4bc4fe6fa763089ebefee70c6cc2a82977cd7ce5d9d317bfb3f94592d5348832  classic/rtkbd-base-idf-ota-esp32-1.2.298-preview.1.bin
+4d54090643bfa9659a3c5a5aaff1769acb36ca299a48079afb366466e05ea5ae  ota-manifest.json
+523d06a3879c93f84574b0df7d457d05e234744ec77b3402dfe556a2c464b79e  s3/airplus/manifest.json
+5ce0cc4f8222a02efe2135bb3f2d37e33124f9da056997e64397519b75ce06cf  s3/airplus/rtkbd-base-idf-ota-esp32s3-airplus-1.2.298-preview.1.bin
+a73090fc01cfbc4860b40a052b244e038b169afad1dbf7e336e4f7d2f8dcbeab  s3/cellplus/manifest.json
+ac4384251bfdb51c12372dbb0f9aa9707fc8f7c40bde3ad5bcb690d4273a71ab  s3/cellplus/rtkbd-base-idf-ota-esp32s3-cellplus-1.2.298-preview.1.bin

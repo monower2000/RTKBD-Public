@@ -10,7 +10,18 @@ The local `release.json` lists the 1.2.284 OTA image and the separate 4 MB full-
 
 ## Latest OTA-only preview
 
-The [1.2.298 OTA-only preview](previews/v1.2.298-preview.1/README.md) adds bounded heap and TLS heartbeat diagnostics and limits serial/persistent logs to warnings, errors, and faults. It includes OTA apps for WT32-ETH01/T-Call, AirPlus, and CellPlus, plus an MCU-aware preview manifest, per-board manifests, checksums, and installation notes. It contains no full-flash images; install only on a device with the compatible existing partition layout. Hardware validation is pending and the default OTA manifest remains on 1.2.284.
+The [1.2.298 OTA-only preview](previews/v1.2.298-preview.1/README.md) adds bounded heap and TLS heartbeat diagnostics and limits serial/persistent logs to warnings, errors, and faults. OTA files are organized by MCU family:
+
+### Classic ESP32
+
+- [WT32-ETH01 / T-Call OTA](previews/v1.2.298-preview.1/classic/rtkbd-base-idf-ota-esp32-1.2.298-preview.1.bin)
+
+### ESP32-S3
+
+- [AirPlus OTA](previews/v1.2.298-preview.1/s3/airplus/rtkbd-base-idf-ota-esp32s3-airplus-1.2.298-preview.1.bin)
+- [CellPlus OTA](previews/v1.2.298-preview.1/s3/cellplus/rtkbd-base-idf-ota-esp32s3-cellplus-1.2.298-preview.1.bin)
+
+The preview also includes an MCU-aware OTA manifest, per-board manifests, and checksums. It contains no full-flash images; use only on a device with the compatible existing partition layout. Hardware validation is pending and the default OTA manifest remains on 1.2.284.
 
 ## 1.2.297 NTRIP backpressure preview
 
