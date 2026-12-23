@@ -8,9 +8,13 @@ Firmware release artifacts for the RTKBD universal base receiver.
 
 The local `release.json` lists the 1.2.284 OTA image and the separate 4 MB full-flash images for WT32-ETH01 and T-Call. Use the image for the connected board.
 
-## All-board NTRIP backpressure preview
+## Latest OTA-only preview
 
-The [1.2.297 all-board preview](previews/v1.2.297-preview.2/README.md) holds one RTCM frame in flight and skips later frames during TCP stalls to prevent a growing stale queue. It includes matching OTA and full-flash images, checksums, and install instructions for WT32-ETH01, T-Call, AirPlus, and CellPlus. Hardware validation is pending; the default OTA manifest remains on 1.2.284.
+The [1.2.298 OTA-only preview](previews/v1.2.298-preview.1/README.md) adds bounded heap and TLS heartbeat diagnostics and limits serial/persistent logs to warnings, errors, and faults. It includes OTA apps for WT32-ETH01/T-Call, AirPlus, and CellPlus, plus an MCU-aware preview manifest, per-board manifests, checksums, and installation notes. It contains no full-flash images; install only on a device with the compatible existing partition layout. Hardware validation is pending and the default OTA manifest remains on 1.2.284.
+
+## 1.2.297 NTRIP backpressure preview
+
+The [1.2.297 all-board preview](previews/v1.2.297-preview.2/README.md) holds one RTCM frame in flight and skips later frames during TCP stalls to prevent a growing stale queue. It includes matching OTA and full-flash images for WT32-ETH01, T-Call, AirPlus, and CellPlus. Hardware validation is pending; the default OTA manifest remains on 1.2.284.
 
 ## CellPlus T-SIM7670G-S3 preview
 

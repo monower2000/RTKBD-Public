@@ -1,0 +1,19 @@
+{
+  "version": "1.2.298",
+  "board": "RTKBD-CellPlus",
+  "profile": "t-a7670x-s3-standard",
+  "target": "esp32s3",
+  "flashSize": 16777216,
+  "partition": "app0/app1",
+  "offset": 65536,
+  "slotSize": 1900544,
+  "otaImage": {
+    "file": "rtkbd-base-idf-ota-esp32s3-cellplus-1.2.298-preview.1.bin",
+    "size": 1320272,
+    "sha256": "ac4384251bfdb51c12372dbb0f9aa9707fc8f7c40bde3ad5bcb690d4273a71ab"
+  },
+  "sourceCommit": "1884834011efaf2c61bee89ac8e254b934b4885b",
+  "espIdfVersion": "5.2.5",
+  "releaseTag": "v1.2.298-preview.1",
+  "hardwareValidation": "pending"
+}
