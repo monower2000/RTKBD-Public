@@ -1,0 +1,71 @@
+{
+  "version": "1.2.299",
+  "target": "esp32",
+  "board": "RTKBD-Air",
+  "profile": "esp32",
+  "flashSize": 4194304,
+  "partitions": {
+    "bootloader": {
+      "offset": 4096,
+      "size": 28672,
+      "sha256": "a380b87042d8878781b20d481b7585ef8fc2750bd9965f3eb2b572c15460d0f9"
+    },
+    "partition_table": {
+      "offset": 32768,
+      "size": 4096,
+      "sha256": "b3e25823dc8371f76d31081df90cc4424bf5913b161bff031808f8a5f25517b8"
+    },
+    "nvs": {
+      "offset": 36864,
+      "size": 20480,
+      "sha256": "1f55ffcddc1fce4d4ab43d09da1f8e58730a19bf3aadd78331c3eaaa8b9b4410"
+    },
+    "otadata": {
+      "offset": 57344,
+      "size": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    "app0": {
+      "offset": 65536,
+      "size": 1900544,
+      "sha256": "5d521e7bd8ed0cb2ec7788ce037b71833ba6b969336cbf1c61fe16903bee63b6"
+    },
+    "app1": {
+      "offset": 1966080,
+      "size": 1900544,
+      "sha256": "5d521e7bd8ed0cb2ec7788ce037b71833ba6b969336cbf1c61fe16903bee63b6"
+    },
+    "factory": {
+      "offset": 3866624,
+      "size": 65536,
+      "sha256": "b477f565eccdacf421b95fb56aa819b3feef4094446a51bd067b6e35ac3e819f"
+    },
+    "coredump": {
+      "offset": 3932160,
+      "size": 65536,
+      "sha256": "71189f7fb6aed638640078fba3a35fda6c39c8962e74dcc75935aac948da9063"
+    },
+    "logs": {
+      "offset": 3997696,
+      "size": 196608,
+      "sha256": "6a99e8b2c57d4bd8c1765792f8631b9c9e0aa4e9848c76cf6d4697dd58537763"
+    }
+  },
+  "boardSha256": "56be28b5c413933ff99e3ee1dd50983b5a490273c5ae25f7606e9db64769dcc7",
+  "factoryDefaultsSha256": "8065be33fb331792bbc1da12dfba24294897b2d3ff639311691a8780e37957e8",
+  "erasedRanges": [],
+  "fullImage": {
+    "file": "rtkbd-base-idf-full-air-1.2.299.bin",
+    "size": 4194304,
+    "sha256": "8c8e04aab5588ee97c9ca7ba1b57fe2a673b340c1e66e352e363a578c8369f30"
+  },
+  "otaImage": {
+    "file": "../rtkbd-base-idf-ota-esp32-1.2.299.bin",
+    "size": 1450320,
+    "sha256": "839a3176e6a5b339ed7531c68de836f3fc9d9f6f61228196d3a74ae06f507fff"
+  },
+  "sourceCommit": "d48e41f20ea57e87a59a2569550fd152b0038620",
+  "espIdfVersion": "5.2.5",
+  "releaseTag": "v1.2.299",
+  "hardwareValidation": "pending"
+}

@@ -1,0 +1,71 @@
+{
+  "version": "1.2.299",
+  "target": "esp32s3",
+  "board": "RTKBD-AirPlus",
+  "profile": "esp32-s3",
+  "flashSize": 16777216,
+  "partitions": {
+    "bootloader": {
+      "offset": 0,
+      "size": 32768,
+      "sha256": "52b10738b30136a73cc48a7caf752b15380e4e39269af740b3a470e012c5f077"
+    },
+    "partition_table": {
+      "offset": 32768,
+      "size": 4096,
+      "sha256": "b394a6756d5f256d04bc6cd562d9a6451f1530e9d94bb0b9e9fb32d951623bba"
+    },
+    "nvs": {
+      "offset": 36864,
+      "size": 20480,
+      "sha256": "1f55ffcddc1fce4d4ab43d09da1f8e58730a19bf3aadd78331c3eaaa8b9b4410"
+    },
+    "otadata": {
+      "offset": 57344,
+      "size": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    "app0": {
+      "offset": 65536,
+      "size": 1900544,
+      "sha256": "fd1068aaf3791f21ed610d4e1323fd831260d2de65268d7aec151ef20f58589f"
+    },
+    "app1": {
+      "offset": 1966080,
+      "size": 1900544,
+      "sha256": "fd1068aaf3791f21ed610d4e1323fd831260d2de65268d7aec151ef20f58589f"
+    },
+    "factory": {
+      "offset": 3866624,
+      "size": 65536,
+      "sha256": "eff2ad02a7d5f0d81489bdbaeb935a5e6dc8aa5ccdb638439bd2f0b84dab76d0"
+    },
+    "logs": {
+      "offset": 3997696,
+      "size": 12779520,
+      "sha256": "740860754856717394fca541093551e9b4b16e768c68d5da63ebda3c61a922a6"
+    },
+    "coredump": {
+      "offset": 3932160,
+      "size": 65536,
+      "sha256": "71189f7fb6aed638640078fba3a35fda6c39c8962e74dcc75935aac948da9063"
+    }
+  },
+  "boardSha256": "ac5d5b8dd9b79e0de4256bb3ad647129b3a2725bc8095ba636c9c96277561bf8",
+  "factoryDefaultsSha256": "ca308a0be20baaa469198934ae2bb0f03d5b140dfa5e83643565a08569cf7a53",
+  "erasedRanges": [],
+  "fullImage": {
+    "file": "rtkbd-base-idf-full-airplus-1.2.299.bin",
+    "size": 16777216,
+    "sha256": "2113d79b60a08ad40d1bad50418c0a10929e132b1fa8251d36149adb57ab9e96"
+  },
+  "otaImage": {
+    "file": "rtkbd-base-idf-ota-esp32s3-airplus-1.2.299.bin",
+    "size": 1330560,
+    "sha256": "d86fbb4fe6717a395dcc4c553bed8db3f5b954448437100455efa7168a8715dc"
+  },
+  "sourceCommit": "d48e41f20ea57e87a59a2569550fd152b0038620",
+  "espIdfVersion": "5.2.5",
+  "releaseTag": "v1.2.299",
+  "hardwareValidation": "pending"
+}
