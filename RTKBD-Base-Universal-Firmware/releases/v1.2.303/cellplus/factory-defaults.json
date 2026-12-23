@@ -1,0 +1,38 @@
+{
+  "common": {
+    "wifi": {
+      "enabled": true,
+      "auto": true,
+      "apEnabled": true,
+      "recovery": {"ssid": "RTKBD-RECOVERY", "password": "12345678"},
+      "profiles": []
+    },
+    "gnss": {
+      "surveyMode": "Survey-In",
+      "surveyDuration": 86400,
+      "surveyDurationUnit": "sec",
+      "surveyAccuracy": 1.0,
+      "ecefX": 0.0,
+      "ecefY": 0.0,
+      "ecefZ": 0.0,
+      "coordinateProfiles": []
+    },
+    "ntrip": {
+      "enabled": true,
+      "caster": "caster.rtkbd.com",
+      "port": 2101
+    },
+    "modem": {
+      "enabled": true,
+      "apn": "internet",
+      "user": "",
+      "password": "",
+      "pin": ""
+    },
+    "ota": {
+      "enabled": true,
+      "auto": false,
+      "intervalHours": 24
+    }
+  }
+}

@@ -21,6 +21,13 @@ The [v1.2.302 stable release](https://github.com/monower2000/RTKBD-Public/releas
 
 Use the OTA only on the matching board profile with a compatible installed partition layout. Full flashing erases saved settings and logs; review the board manifest and back up configuration first.
 
+## CellPlus modem status update
+
+A CellPlus-specific v1.2.303 build is available with boot-time IMEI and operator probing. Operator checks continue while the modem registers; PPP remains deferred. Hardware validation is pending.
+
+- [Download CellPlus OTA v1.2.303](https://raw.githubusercontent.com/monower2000/RTKBD-Public/main/RTKBD-Base-Universal-Firmware/releases/v1.2.303/cellplus/rtkbd-base-idf-ota-esp32s3-cellplus-1.2.303.bin)
+- [CellPlus full-flash image](https://raw.githubusercontent.com/monower2000/RTKBD-Public/main/RTKBD-Base-Universal-Firmware/releases/v1.2.303/cellplus/rtkbd-base-idf-full-cellplus-1.2.303.bin) · [manifest](releases/v1.2.303/cellplus/manifest.json) · [checksums](releases/v1.2.303/cellplus/SHA256SUMS)
+
 ## Retained previews
 
 | Update | Summary | Preview details |
