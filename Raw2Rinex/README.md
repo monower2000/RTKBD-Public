@@ -4,8 +4,8 @@ RTKBD Raw2Rinex is an offline Android converter for SingularXYZ/ComNav static ra
 
 ## Latest release
 
-- [Download RTKBD Raw2Rinex 2.3.3 release APK](https://github.com/monower2000/RTKBD-Public/releases/download/raw2rinex-v2.3.3/Raw2Rinex-2.3.3-release.apk)
-- [Release page, debug APK, and SHA-256 checksums](https://github.com/monower2000/RTKBD-Public/releases/tag/raw2rinex-v2.3.3)
+- [Download RTKBD Raw2Rinex 2.3.4 release APK](https://github.com/monower2000/RTKBD-Public/releases/download/raw2rinex-v2.3.4/Raw2Rinex-2.3.4-release.apk)
+- [Release page, debug APK, and SHA-256 checksums](https://github.com/monower2000/RTKBD-Public/releases/tag/raw2rinex-v2.3.4)
 
 The converter supports Full Multi-GNSS, Failsafe, and CSRS GPS + GLONASS + Galileo output at 30-second intervals. RTCM raw is first in the input selector, followed by SingularXYZ raw. For recordings spanning more than one GPS date, the app enables a daily-output checkbox and date dropdown. Daily ZIP output keeps the selected date in its filename and finishes as `.zip`. Converter files are saved without a prompt under `/storage/emulated/0/RTKBD/Raw2Rinex/output`.
 
@@ -17,7 +17,7 @@ The ZIP-input path was checked with a 499 MB RINEX observation file containing 8
 
 ## Build details
 
-Version 2.3.3 uses application ID `com.rtkbd.xyz2rinex`. Debug and release APKs include RTKLIB-based native PPP libraries for `armeabi-v7a`, `arm64-v8a`, `x86`, and `x86_64`. The release APK has the same signing certificate as 2.2.7.
+Version 2.3.4 uses application ID `com.rtkbd.xyz2rinex`. Debug and release APKs include RTKLIB-based native PPP libraries for `armeabi-v7a`, `arm64-v8a`, `x86`, and `x86_64`. The release APK has the same signing certificate as 2.2.7.
 
 Created by Monower Sohel  
 (c) rtkbd.com 2026
